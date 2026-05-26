@@ -1,0 +1,8 @@
+body { background: #b556f6; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 55px; display: flex; }
+.block-user-0 { color: #9de616; font-size: 15px; margin-bottom: 5px; }
+.block-logger-1 { color: #bb7f2e; font-size: 12px; margin-bottom: 5px; }
+.block-cache-2 { color: #f855cd; font-size: 18px; margin-bottom: 5px; }
+.block-session-3 { color: #67f0dc; font-size: 14px; margin-bottom: 5px; }
+.block-router-4 { color: #f5ff89; font-size: 19px; margin-bottom: 5px; }
+.block-cart-5 { color: #4ad9c3; font-size: 15px; margin-bottom: 5px; }
