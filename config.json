@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "helperspdate",
+        "uuid": 6057892,
+        "checksum": "zpcanc"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
